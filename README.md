@@ -15,7 +15,7 @@ Original Description:
 ---
 ## Interaction Instructions
 
-> Use the arrow keys `←↑→` or `W/A/D` to move and jump
+> Use the arrow keys `←/↑/→` or `W/A/D` to move and jump
 > Reach and sit on the red portal to charge it, after a while the level progresses
 
 ---
